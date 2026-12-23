@@ -2,7 +2,7 @@
 
 Proyek portofolio *end-to-end* Business Intelligence yang mengolah data transaksi pemesanan hotel mentah menjadi dashboard interaktif bergaya **Midnight Tech** di **Tableau Public**. Proyek ini mencakup proses ETL, pembersihan data, pemodelan **Star Schema**, audit anomali tanggal, hingga perumusan rekomendasi bisnis.
 
-🔗 **Interactive Dashboard:** [Lihat di Tableau Public]([https://public.tableau.com/views/DashboardHotelOverview/DashboardHotelBookingOverview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+🔗 **Interactive Dashboard:** [Lihat di Tableau Public](https://public.tableau.com/views/DashboardHotelOverview/DashboardHotelBookingOverview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ![Hotel Booking BI Dashboard](assets/hotel_booking_dashboard.png)
 
