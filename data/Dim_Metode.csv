@@ -1,0 +1,6 @@
+payment_id,metode_pembayaran
+P001,Cash
+P003,QRIS
+P004,Transfer
+P005,E-Wallet
+P006,Credit Card
